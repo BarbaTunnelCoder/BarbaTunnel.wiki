@@ -102,10 +102,10 @@ You many wonder at first that's why I say the advantage is that the service shou
 ### Why anti-filtering solution should have commercial plans?
 
 The key to this method is that it should not be free even if possible. Let me first tell the weakness of free public proxies and VPN services.
-1. Users will immediately publish and share the same IP address to others so the government will find them easily, and they will be blocked sooner or later.
-2. Even If a server does not block by the firewall, then the number of its users grew dramatically, until the server resources are not enough to support all of its users, and will be out of service sooner or later.
-3. Free services do not have any income or much encouragement for volunteers to maintain and support services.
-4. Most of the people do not have much knowledge and time to dig and search into the Internet to find temporary a public proxy server; most of them are out of service and may already be blocked.
+* Users will immediately publish and share the same IP address to others so the government will find them easily, and they will be blocked sooner or later.
+* Even If a server does not block by the firewall, then the number of its users grew dramatically, until the server resources are not enough to support all of its users, and will be out of service sooner or later.
+* Free services do not have any income or much encouragement for volunteers to maintain and support services.
+* Most of the people do not have much knowledge and time to dig and search into the Internet to find temporary a public proxy server; most of them are out of service and may already be blocked.
 
 The cost of service is not important, it can be even 0.5$ per month. The advantage is that commercial users will not publish and share Server IPs so firewall and its mercenaries couldn't find them by searching. Selling proxy account has much profit (I will describe later) and does not need much knowledge and investment so many smugglers will be raised. Such business should be illegal governments, it makes governments act as natural anti-trust organization and prevent a big seller appear. But it is good news because it makes thousands small seller appear with thousands isolated and scattered network. Competition in sellers will be raised due to high profit, and it leads to better service. Now sellers are finding people instead people look for them. Common people without computer knowledge should have access to the bypass Internet censorship.
 
@@ -117,13 +117,14 @@ I have estimated that the server can serve maximum 30 users, but when I got the 
 It depends on how much Internet is filtered in that region, If the Internet just filtered at the basic level, then the majority of people accept censorship and only some limited users may use Anti-Filtering services, but in a country such as China where the Internet strongly restricted specially when Firewall Side Effect raised, then it is mandatory for all users to look for a Firewall Circumvention. In this case, major public anti-filtering services aren't working or so slow too; it is nearly impossible for normal users to find a method. In this situation Internet usually not meaning without Firewall Circumvention because of Firewall Side Effect, so people who pay for carrier or ISP surely will pay for commercial proxy to get Internet access especially if the price is low enough. 
 
 **Pros**
-1. It is impossible for Firewall to find proxy servers with robot and even mercenary. 
-2. Servers will not overload by huge requests because seller controls it.
-3. The service quality should be good due to compete.
-4. It does not require a big investment, so there is much interest from many small sellers to set up more servers.
+* It is impossible for Firewall to find proxy servers with robot and even mercenary. 
+* Servers will not overload by huge requests because seller controls it.
+* The service quality should be good due to compete.
+* It does not require a big investment, so there is much interest from many small sellers to set up more servers.
+
 **Cons **
-1. Not Free and requires money transaction.
-2. Users should trust to unknown people for non secure connections. 
+* Not Free and requires money transaction.
+* Users should trust to unknown people for non secure connections. 
 
 # Idea for Common Anti-Filtering Organization
 Regardless of technology and implementation for connection, I think Common Anti-Filtering Organization such as Ultrasurf, Psiphon and Freegate can be used as a reliable service. The key is that they should offer commercial plans with private servers beside free services. Commercial plans should have been following features:
