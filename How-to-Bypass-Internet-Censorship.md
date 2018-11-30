@@ -1,9 +1,9 @@
 # Summary
-The importance of Internet Censorship Circumvention described, and common circumvention methods have been compared. Finally, I prove why "Commercial and Private Proxy Servers" are the best solution. 
+The importance of Internet Censorship Circumvention is described, and common circumvention methods have been compared. Finally, I prove why "Commercial and Private Proxy Servers" are the best solution. 
 
 # Table of Contents
 * How much Internet is being filtered?
-   * Unordered sub-list.  Side Effect Disaster
+   * Side Effect Disaster
 * Internet Censorship Circumvention Methods
    * Anonymous P2P Software such Tor
    * Free Public Proxy Servers such as Freegate and Ultrasurf
@@ -19,11 +19,11 @@ In many countries with a large population, people struggle to use basic Internet
 * [Internet censorship](http://en.wikipedia.org/wiki/Internet_censorship)
 * [Internet censorship by country](http://en.wikipedia.org/wiki/Internet_censorship_by_country)
 
-Additionally other censorship and restriction applied to people in some countries via US and European policy such as:
+Additionally, other censorship and restriction applied to people in some countries via US and European policy such as:
 * Commercial Sites
 * Some Web Hosting providers, for example, godady.com blocks some countries IPs reach their network so millions of sites that exist in such hosting are being blocked even without knowing it. 
 
-There is still much more firewall problems that I called "Firewall Side Effect Disaster". There is much Internet censorship circumvention software that helps people to bypass Internet censorship by a variety of methods. It leads government to create stricter and stronger Firewalls and there is a battle between Firewall and anti-censorship software,  but the real problem has been raised now. Regardless of who success there are many serious services, protocols and application sacrificed in this battle. It causes common people who even don't want and plan to bypass the censorship has been sacrificed and going to face trouble with the base Internet usage. 
+There is still much more firewall problems that I called "Firewall Side Effect Disaster". There is much Internet censorship circumvention software that helps people to bypass Internet censorship by a variety of methods. It leads government to create stricter and stronger Firewalls, and there is a battle between Firewall and anti-censorship software,  but the real problem has been raised now. Regardless of who success there are many serious services, protocols and application sacrificed in this battle. It causes common people who even don't want and plan to bypass the censorship has been sacrificed and going to face trouble with the base Internet usage. 
 
 ## Firewall Side Effect Disaster
 Usually people who run the Firewall don't want to disable or restrict or block all services, but many services became useless because of the nature of Firewall and implementation. To prevent tunneling application work, Firewalls need to block many critical technologies otherwise it is impossible to block many tunneling applications. 
@@ -31,10 +31,10 @@ Usually people who run the Firewall don't want to disable or restrict or block a
 * Limit or reduce the speed of TCP (non HTTP) connections!
 * Limit or reduce the speed of UDP connections!
 * Limit or reduce the speed of VPN connections!
-In theory, Firewall couldn't win against tunneling software without these restrictions but majority the Internet based on these protocols, just imagine how an application can work without these protocols! Thousands of applications encounter a serious problem and even miss-functionality such as Map just because firewall wants to block some rare tunneling application! 
-It leads and forces people to find a censorship circumvention but not to reach government abandoned site, they use them in order to use just the Internet and regular service such as email. It is going black and white: 
-* Black: They can't bypass censorship so they have not internet.
-* White: They bypass censorship so they have internet.
+In theory, Firewall couldn't win against tunneling software without these restrictions, but majority the Internet based on these protocols, just imagine how an application can work without these protocols! Thousands of applications encounter a serious problem and even mis-functionality such as Map just because firewall wants to block some rare tunneling application! 
+It leads and forces people to find a censorship circumvention, but not to reach government abandoned site, they use them in order to use just the Internet and regular service such as email. It is going black and white: 
+* Black: They can't bypass censorship, so they have not internet.
+* White: They bypass censorship, so they have internet.
 The winning of Firewall in these battle lead to total disconnection of the Internet and it changes the duty of tunneling software from **Internet censorship circumvention** to **Internet Blocking circumvention**.
 ​
 # Internet Censorship Circumvention Methods
@@ -135,5 +135,4 @@ Regardless of technology and implementation for connection, I think Common Anti-
 4. Use variety of protocols and technology such as what BarbaTunnel HTTP and UDP tunnel protocols. 
 
 Lets people pay for their own freedom!
-
 
