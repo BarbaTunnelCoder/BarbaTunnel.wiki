@@ -19,3 +19,6 @@
 ## Miscellaneous
 * [[Version History]]
 * [[Tested Platforms]]
+
+## Related Documents
+[[How to setup and configure PPTP VPN tunnel on Windows Server 2008 to share internet traffic?]]
