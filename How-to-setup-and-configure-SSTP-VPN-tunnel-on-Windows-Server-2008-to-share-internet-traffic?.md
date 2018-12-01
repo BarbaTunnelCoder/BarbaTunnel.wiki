@@ -75,7 +75,7 @@ If your Windows Server 2008 is not R2 version you should run following command t
 
 * Restart “Routing as Remote Access services” by going to context menu of your Server Name then open "All Tasks" sub-menu and select "Restart".
 
-	[[https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/win2008sstp/RRAS-Restart.png|alt=Restarting Routing and Remote Access Properties of your server]]
+	[[https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/win2008pptp/RRAS-Restart.png|alt=Restarting Routing and Remote Access Properties of your server]]
 
 _More Info: [http://support.microsoft.com/kb/947027](http___support.microsoft.com_kb_947027)_
 
