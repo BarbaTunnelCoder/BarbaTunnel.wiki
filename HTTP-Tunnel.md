@@ -12,7 +12,9 @@ Bypass firewall by creating fast, reliable and consistence tunnel via POST and G
 
 ## Barba Courier
 Barba Courier send packet to other peer via concurrent standard HTTP browser connection.
-![BarbaCourier Diagram](HTTP-Tunnel_BarbaCourierDiagram.png)
+
+[[https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/HTTP-Tunnel_BarbaCourierDiagram.png|alt=Barba Courier Diagram]]
+
 
 ### Involved Class
 BarbaCourier, BarbaCourierServer, BarbaCourierClient
