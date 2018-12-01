@@ -1,3 +1,7 @@
+## 8.3.1
+* **Update:** Compiled with Visual Studio 2017.
+* **Update:** Fix documents moved from codeplex to github
+
 ## 8.3
 * **Update:** Revert back to WinDivert 1.1.1 due to instability suspicions
 
