@@ -57,7 +57,7 @@ BarbaClient grab packets of this protocol and put them to tunnel.
 Format: Protocol:Port
 Sample1 for PPTP: GRE:*,TCP:1723
 Sample2 for L2TP: ESP:*,UDP:1701,UDP:500,UDP:4500
-Sample3 for Custom: {"UDP:150,TCP:500,ICMP:**,IGMP**,GGP**,PUP:**,IDP:**,ND:**"}
+Sample3 for Custom: {"UDP:150,TCP:500,ICMP:*,IGMP:*,GGP:*,PUP:*,IDP:*,ND:*"}
 
 ## RealPort
 **Required**, Valid for UDP-Redirect and TCP-Redirect.
