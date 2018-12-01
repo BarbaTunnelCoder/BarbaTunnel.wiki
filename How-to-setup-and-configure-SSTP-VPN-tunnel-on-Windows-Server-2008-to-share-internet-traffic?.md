@@ -50,7 +50,7 @@ SSTP VPN requires valid certificate, but if you don't have valid certificate you
 	[[https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/win2008sstp/CertificateImportFinish.png|alt=Certificate Import Wizard - Finish]]
 
 ## Configure SSTP VPN for Windows Server 2008 R2
-* Do all steps in [[How to setup and configure PPTP VPN tunnel on Windows 2008 to share internet traffic?]]
+* Do all steps in [[How to setup and configure PPTP VPN tunnel on Windows Server 2008 to share internet traffic?]]
 * From start menu find and open "Routing and Remote Access". It is usually under "Administrative Tools" menu.
 * Select your Server Name and open its context menu by pressing right click on the mouse then select "Properties".
 
