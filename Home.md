@@ -1,10 +1,10 @@
-Welcome to the BarbaTunnel wiki!
+## Story
+[[How to Bypass Internet Censorship]]
 
+## Using BarbaTunnel
 [[Quick Start|Quick Start]]
 
-# Configuration File Templates
+## Configuration File Templates
 [[barbatunnel.ini]]
 
 [[config.ini]]
-
-[[How to Bypass Internet Censorship]]
