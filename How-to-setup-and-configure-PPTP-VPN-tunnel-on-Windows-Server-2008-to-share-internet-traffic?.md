@@ -85,5 +85,5 @@ By default users could not connect to your server via VPN unless you enable it.
 Your server is now ready to accept VPN connection and route network traffic for users in Windows Users.
 
 ## See Also
-[[How to disable multi-login on a same account on Windows Server 2008?]]
+[[How to disable multi login of a same VPN account on Windows Server 2008?]]
 
