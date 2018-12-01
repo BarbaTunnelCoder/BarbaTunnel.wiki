@@ -8,7 +8,7 @@ See following document to Create a Self-Signed Server Certificate in IIS 7 using
 ## Method2: Using command-line 
 There is a batch file that uses Microsoft "makecert.exe" and "pvk2pfx.exe" Tools​.
 
-1. ​Download "[CreateRootCertificate.zip](How to create self-singed certificate_CreateRootCertificate.zip)" file and extract it.
+1. ​Download "[CreateRootCertificate.zip](https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/create-cert/CreateRootCertificate.zip)" file and extract it.
 1. Run "_CreateRoot.bat".
 1. Select "None" when it prompts Create Private Key Password.
 Note: You can edit "_CreateRoot.bat" and change "CerFileName" and "CN" parameters to set your own name for the file and certificate subject.
@@ -21,7 +21,6 @@ The major difference between Self Signed Certificate and valid certificate is th
 1. Extract it and put your certificate in extracted folder.
 1. Run install.vbs on client machine.
 
-<a href="https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/create-cert/InstallRootCertifcate.zip">Click to Download</a>
 
 **Note**: You can install it manually from your system Certificate Manager.
 
