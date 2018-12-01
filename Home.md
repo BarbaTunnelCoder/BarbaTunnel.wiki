@@ -10,6 +10,9 @@
 * [[barbatunnel.ini]]
 * [[config.ini]]
 
+## Troubleshoot
+* [[Error: Failed to open Divert device In Windows Server 2008 (non R2)]]
+
 ## Design & Implementation
 * [[HTTP-Tunnel]]
 
