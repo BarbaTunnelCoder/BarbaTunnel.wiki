@@ -58,7 +58,7 @@ SSTP VPN requires valid certificate, but if you don't have valid certificate you
 
 * Go to "Security" page and in SSL certificate binding is selected your certificate then press "OK".
 
-	[[https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/win2008pptp/RRAS-Security.png|alt=RRAS Properties - Security]]
+	[[https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/win2008sstp/RRAS-Security.png|alt=RRAS Properties - Security]]
 
 * Restart “Routing as Remote Access services” by going to context menu of your Server Name then open "All Tasks" sub-menu and select "Restart".
 
