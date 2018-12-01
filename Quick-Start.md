@@ -4,22 +4,22 @@ BarbaTunnel usually should be used conjunction with a VPN or an exiting tunnel o
 BarbaTunnel requires .NET Framework 4.5 for "Barba Monitor" and "Barba Service", but BarbaTunnel.exe does not need .NET Framework, so you can run it manually on both client and server side without .NET Framework.
 
 # Configure Server
-* Login to your Windows Server.
-* Download BarbaTunnel and extract it.
-* Open "[barbatunnel.ini](barbatunnel.ini)" in BarbaTunnel folder and set "ServerMode=1"
-* Go to BarbaTunnel folder and open "config\servername" folder then open "HTTP-Retunnel.ini" file.
-	* Set "ServerAddress" to your server ip address (required).
-* Run "Install.vbs"
-* Run "Run.Vbs"
-	* Server already configured for specific ports, for custom configuration see "[config.ini](config.ini)".
+1. Login to your Windows Server.
+1. Download BarbaTunnel and extract it.
+1. Open "[barbatunnel.ini](barbatunnel.ini)" in BarbaTunnel folder and set "ServerMode=1"
+1. Go to BarbaTunnel folder and open "config\servername" folder then open "HTTP-Retunnel.ini" file.
+   * Set "ServerAddress" to your server ip address (required).
+1. Run "Install.vbs"
+1. Run "Run.Vbs"
+   * Server already configured for specific ports, for custom configuration see "[config.ini](config.ini)".
 
 # Configure Client Machine
-* Login to your Windows Client.
-* Download BarbaTunnel and extract it.
-* Copy "config" folder and its config files that you have already created them in the server machine.
-* Run "Install.vbs"
-* Run "Run.Vbs"
-* Try to establish a VPN connection to your server
+1. Login to your Windows Client.
+1. Download BarbaTunnel and extract it.
+1. Copy "config" folder and its config files that you have already created them in the server machine.
+1. Run "Install.vbs"
+1. Run "Run.Vbs"
+1. Try to establish a VPN connection to your server
 
 # Remarks
 * It is recommended to rename "servername" folder to your server name or server ip (optional).
