@@ -19,11 +19,6 @@ Please note the actual in-depth comparison should between WFP and WinpkFilter, b
 * WinDivert filter packets at Network Transport Layer while WinPKFilter filter packets at Network Data-Link Layer.
 * WinPKFilter should be compared with WFP too because the main job of WinDivert exists in WFP while WinPKFilter do all stuff perhaps with NDIS driver mode.
 
-Markdown | Less | Pretty
---- | --- | ---
-*Still* | `renders` | **nicely**
-1 | 2 | 3
-
 ## Filter Driver Compatibility Table
 Driver | Windows XP |  Server 2003 |  Windows Vista, 7, 8 |  Server 2008 |  2008 R2, 2012  |  XEN Virtualaiztion |  HyperV Virtualization |  VMware Virtualization | Parrarel Virtuozo Virtualization
 --- | --- | --- | --- | --- | --- | --- | --- | --- | ---
