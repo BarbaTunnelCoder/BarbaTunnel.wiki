@@ -17,7 +17,7 @@ Note: You can edit "_CreateRoot.bat" and change "CerFileName" and "CN" parameter
 
 # Installing Self Signed Certificate 
 The major difference between Self Signed Certificate and valid certificate is that Self Signed Certificate will not be accepted by client machine unless you install it manually in "Trusted Root Certification Authroties" of users' local machine. Here a batch file to do this:
-1. Download [[https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/create-cert/InstallRootCertifcate.zip|alt=InstallRootCertifcate.zip]]
+1. Download [InstallRootCertifcate.zip](https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/create-cert/InstallRootCertifcate.zip)
 1. Extract it and put your certificate in extracted folder.
 1. Run install.vbs on client machine.
 
