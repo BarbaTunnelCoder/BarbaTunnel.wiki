@@ -15,3 +15,7 @@
 
 ## Design & Implementation
 * [[HTTP-Tunnel]]
+
+## Miscellaneous
+* [[Version History]]
+* [[Tested Platforms]]
