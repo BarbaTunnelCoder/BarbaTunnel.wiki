@@ -30,7 +30,7 @@ Driver | Windows XP |  Server 2003 |  Windows Vista, 7, 8 |  Server 2008 |  2008
 WinDivert   | No | No | Yes | Yes (1) | Yes | Yes | Yes | Yes | No
 WinpkFitler | Yes | Yes | Yes | Yes | Yes | No (2) | Yes | Yes | No
 
-1. It requires to install update. [More information](https://barbatunnel.codeplex.com/wikipage?title=Error%3a%20Failed%20to%20open%20Divert%20device%20%28110%29%20In%20Windows%20Server%202008%20%28non%20R2%29).
+1. It requires to install update. [[More information|Error: Failed to open Divert device In Windows Server 2008 (non R2)]]
 2. It is not officially documented, just I couldn't install it.
 
 ## Can we use WinpkFilter on one side and WinDivert on the other side?
