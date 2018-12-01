@@ -1,5 +1,3 @@
-# How to disable multi-login of a same account on Windows Server 2008?
-
 Windows server accept any user with same username and password connect from several places. There are many third party application that help you to prevent and manage VPN accounts, but if you don't want to install any third party application you can use this trick that help you to disable multi-login of same user on windows server.
 
 ## Requirements
