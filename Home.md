@@ -4,6 +4,7 @@ Welcome to the BarbaTunnel wiki!
 
 # Configuration File Templates
 [[barbatunnel.ini]]
+
 [[config.ini]]
 
 [[How to Bypass Internet Censorship]]
