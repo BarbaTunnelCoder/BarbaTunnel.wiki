@@ -1,7 +1,7 @@
 BarbaTunnel usually should be used conjunction with a VPN or an exiting tunnel or proxy software, it can also be used for port redirection too.
 
 # Requirements
-BarbaTunnel requires .NET Framework 4.5 for "Barba Monitor" and "Barba Service", but BarbaTunnel.exe does not need .NET Framework, so you can run it manually on both client and server side without .NET Framework.
+BarbaTunnel requires .NET Framework 4.6 for "Barba Monitor" and "Barba Service", but BarbaTunnel.exe does not need .NET Framework, so you can run it manually on both client and server side without .NET Framework.
 
 # Configure Server
 1. Login to your Windows Server.
