@@ -21,4 +21,5 @@
 * [[Tested Platforms]]
 
 ## Related Documents
-[[How to setup and configure PPTP VPN tunnel on Windows Server 2008 to share internet traffic?]]
+* [[How to setup and configure PPTP VPN tunnel on Windows Server 2008 to share internet traffic?]]
+* [[How to disable multi-login of a same VPN account on Windows Server 2008?]]
