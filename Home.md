@@ -3,6 +3,7 @@
 
 ## Using BarbaTunnel
 [[Quick Start]]
+
 [[Configuring HTTP-Tunnel on port 80]]
 
 ## Configuration File Templates
