@@ -54,15 +54,15 @@ SSTP VPN requires valid certificate, but if you don't have valid certificate you
 * From start menu find and open "Routing and Remote Access". It is usually under "Administrative Tools" menu.
 * Select your Server Name and open its context menu by pressing right click on the mouse then select "Properties".
 
-	[[https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/win2008sstp/RRAS-Properties.png|alt=Launching Routing and Remote Access Properties of your server]]
+	[[https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/win2008pptp/RRAS-Properties.png|alt=Launching Routing and Remote Access Properties of your server]]
 
 * Go to "Security" page and in SSL certificate binding is selected your certificate then press "OK".
 
-	[[https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/win2008sstp/RRAS-Security.png|alt=RRAS Properties - Security]]
+	[[https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/win2008pptp/RRAS-Security.png|alt=RRAS Properties - Security]]
 
 * Restart “Routing as Remote Access services” by going to context menu of your Server Name then open "All Tasks" sub-menu and select "Restart".
 
-	[[https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/win2008sstp/RRAS-Restart.png|alt=Restarting Routing and Remote Access Properties of your server]]
+	[[https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/win2008pptp/RRAS-Restart.png|alt=Restarting Routing and Remote Access Properties of your server]]
 
 ## Configure SSTP VPN for Windows Server 2008
 If your Windows Server 2008 is not R2 version you should run following command to bind your certificate to SSTP VPN Server.
