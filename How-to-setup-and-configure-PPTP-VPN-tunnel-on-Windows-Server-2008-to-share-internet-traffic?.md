@@ -1,5 +1,3 @@
-# How to setup and configure PPTP VPN tunnel on Windows Server 2008 to share internet traffic?
-
 ## Requirements
 * "Windows Server 2008 Standard" or "Enterprise" or "Data Center edition". Not "Web edition"!
 * This document is for Windows Server 2008 R2 but it almost same for Windows Server 2008.
