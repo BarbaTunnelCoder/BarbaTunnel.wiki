@@ -8,7 +8,7 @@
 ## Install "Routing and Remote Access Services"
 1. Login to your Windows 2008 Server.
 1. From start menu find and open "Server Manager" and go to "Roles" page then select "Add Roles".
-	* ![Server Manager](How to setup and configure PPTP VPN tunnel on Windows 2008 R2 to share internet traffic_ServerManager.png)
+	* [[https://github.com/BarbaTunnelCoder/BarbaTunnel/tree/master/docs/win2008pptp/ServerManager.png|alt=Server Manager]]
 1. In "Add Roles Wizard" go to "Select Server Roles" page and select "Network Policy And Access Services".
 	* ![Add Roles Wizard - Select Server Roles](How to setup and configure PPTP VPN tunnel on Windows 2008 R2 to share internet traffic_SelectServerRoles.png)
 1. Go to "Role Services" page and select "Routing and Remote Access Services". Make sure "Remote Access Services” and “Routing" items is selected too.
