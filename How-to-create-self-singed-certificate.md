@@ -21,6 +21,8 @@ The major difference between Self Signed Certificate and valid certificate is th
 1. Extract it and put your certificate in extracted folder.
 1. Run install.vbs on client machine.
 
+<a href="https://github.com/BarbaTunnelCoder/BarbaTunnel/blob/master/docs/create-cert/InstallRootCertifcate.zip">Click to Download</a>
+
 **Note**: You can install it manually from your system Certificate Manager.
 
 
