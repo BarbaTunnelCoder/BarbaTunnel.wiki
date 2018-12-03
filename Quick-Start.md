@@ -3,6 +3,8 @@ BarbaTunnel usually should be used conjunction with a VPN or an exiting tunnel o
 # Requirements
 BarbaTunnel requires .NET Framework 4.6 for "Barba Monitor" and "Barba Service", but BarbaTunnel.exe does not need .NET Framework, so you can run it manually on both client and server side without .NET Framework.
 
+**Note: ** Does not work on Amazon servers with Elastic IP!
+
 # Configure Server
 1. Login to your Windows Server
 1. [Download Barbatunnel](https://github.com/BarbaTunnelCoder/BarbaTunnel/releases) and extract it
